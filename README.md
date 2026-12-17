@@ -1,6 +1,12 @@
-# مراد | Arabic Question Intent Classification
+# MURAD | Arabic Question Intent Classification
 
 An original academic Arabic NLP project for **Project 6**, using AAFAQ and a pretrained Qwen2.5-7B-Instruct LLM. The system identifies the purpose of an Arabic question rather than answering it. The final method is **V6: dynamic few-shot prompting, character TF-IDF example retrieval, and restricted next-token logits**. No model training or fine-tuning was performed.
+
+## Team Members
+
+- Shaza Abdelnasser Sayed
+- Shaimaa Shaaban Khalifa
+- Samuel Nasser Adwar
 
 ## Results
 
@@ -29,7 +35,7 @@ AAFAQ is a Modern Standard Arabic question classification benchmark. The supplie
 - Example pool: 1,000; validation: 500; test: 500. All three subsets retain all 14 classes and have no normalized question-key overlap. Near paraphrases are not guaranteed absent.
 - `data/processed` was rebuilt from the original dataset and the submitted preparation notebook. Both validation and test rows are exactly aligned, in order, with all stored predictions.
 
-The intent classes are: إعراب، اختيار، استدلال، اقتراح، تخطيط، ترتيب، تعريف، تفسير، تنبؤ، حساب، رأي، شرح، معلوماتي، مقارنة.
+The 14 intent classes (English translations of the original Arabic labels) are: Grammatical Parsing, Choice, Inference, Suggestion, Planning, Ordering, Definition, Reasoning, Prediction, Calculation, Opinion, Explanation, Informational, and Comparison.
 
 ## Experiments (same 500-question validation set)
 
@@ -123,11 +129,11 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Open the local URL printed by Streamlit, enter an Arabic question and click تصنيف السؤال. The optional explanation and retrieved examples are shown below the fixed classification. If running on a GPU host other than your laptop, use that host's authorized port forwarding or supported application hosting; no public tunnel is configured automatically. For experimental 4-bit deployment, install `bitsandbytes` and select NF4 in the sidebar. NF4 is not the configuration that achieved 90.6%.
+Open the local URL printed by Streamlit, enter an Arabic question and click the Classify Question button. The optional explanation and retrieved examples are shown below the fixed classification. If running on a GPU host other than your laptop, use that host's authorized port forwarding or supported application hosting; no public tunnel is configured automatically. For experimental 4-bit deployment, install `bitsandbytes` and select NF4 in the sidebar. NF4 is not the configuration that achieved 90.6%.
 
 ## Live demo screenshots
 
-The Streamlit application was successfully connected to the active Kaggle V6 notebook and used for remote inference. For the Arabic question “ما الفرق بين الذكاء الاصطناعي والتعلم الآلي؟”, V6 returned **مقارنة** (comparison) with an optional explanation. The captured request took 7.95 seconds, including connection and explanation. This is a functional demonstration, not a new accuracy or latency benchmark.
+The Streamlit application was successfully connected to the active Kaggle V6 notebook and used for remote inference. For an Arabic question meaning “What is the difference between artificial intelligence and machine learning?”, V6 returned the **Comparison** intent with an optional explanation. The captured request took 7.95 seconds, including connection and explanation. This is a functional demonstration, not a new accuracy or latency benchmark.
 
 ### Interface and connection
 
