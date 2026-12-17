@@ -1,0 +1,11 @@
+{
+    "experiment": "V8_Contrastive_Few_Shot",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.854,
+    "macro_precision": 0.7899138016614413,
+    "macro_recall": 0.8639465710549087,
+    "macro_f1": 0.8065593965664127,
+    "valid_output_rate": 1.0,
+    "inference_time_seconds": 469.44560170173645
+}

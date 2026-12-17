@@ -1,0 +1,11 @@
+{
+    "experiment": "V3_Restricted_Logits",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.73,
+    "macro_precision": 0.6299591005602314,
+    "macro_recall": 0.7470625793518751,
+    "macro_f1": 0.6290088253031605,
+    "valid_output_rate": 1.0,
+    "inference_time_seconds": 161.0979745388031
+}

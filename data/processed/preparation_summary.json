@@ -1,0 +1,30 @@
+{
+    "dataset": "AAFAQ",
+    "seed": 42,
+    "original_samples": 5009,
+    "cleaned_samples": 4608,
+    "removed_samples": 401,
+    "conflicting_groups": 9,
+    "sampled_samples": 2000,
+    "number_of_classes": 14,
+    "classes": [
+        "إعراب",
+        "اختيار",
+        "استدلال",
+        "اقتراح",
+        "تخطيط",
+        "ترتيب",
+        "تعريف",
+        "تفسير",
+        "تنبؤ",
+        "حساب",
+        "رأي",
+        "شرح",
+        "معلوماتي",
+        "مقارنة"
+    ],
+    "example_pool": 1000,
+    "validation_samples": 500,
+    "test_samples": 500,
+    "data_leakage": false
+}

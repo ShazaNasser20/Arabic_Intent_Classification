@@ -1,0 +1,11 @@
+{
+    "experiment": "V7_Prefix_Aware_Few_Shot",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.868,
+    "macro_precision": 0.8140653722344193,
+    "macro_recall": 0.8944328515239294,
+    "macro_f1": 0.8395214679701896,
+    "valid_output_rate": 1.0,
+    "inference_time_seconds": 390.92518639564514
+}

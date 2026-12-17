@@ -1,0 +1,11 @@
+{
+    "experiment": "V5_Class_Disambiguation",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.748,
+    "macro_precision": 0.6282272974271513,
+    "macro_recall": 0.7093086950661303,
+    "macro_f1": 0.639635580779237,
+    "valid_output_rate": 1.0,
+    "inference_time_seconds": 308.2919912338257
+}

@@ -1,0 +1,11 @@
+{
+    "experiment": "V4_Balanced_Few_Shot",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.666,
+    "macro_precision": 0.6153330158404557,
+    "macro_recall": 0.777592075936754,
+    "macro_f1": 0.6226127491468605,
+    "valid_output_rate": 1.0,
+    "inference_time_seconds": 514.0254418849945
+}

@@ -1,0 +1,11 @@
+{
+    "experiment": "V6_Dynamic_Few_Shot",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.878,
+    "macro_precision": 0.8256680481320339,
+    "macro_recall": 0.8623449909002385,
+    "macro_f1": 0.8269454692046992,
+    "valid_output_rate": 1.0,
+    "inference_time_seconds": 390.0978899002075
+}

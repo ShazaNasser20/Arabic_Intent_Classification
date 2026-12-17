@@ -1,0 +1,11 @@
+{
+    "experiment": "V2_Zero_Shot_Definitions",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "samples": 500,
+    "accuracy": 0.714,
+    "macro_precision": 0.6162146784754154,
+    "macro_recall": 0.8131497445188777,
+    "macro_f1": 0.6326216343367219,
+    "valid_output_rate": 0.994,
+    "inference_time_seconds": 160.16210794448853
+}
