@@ -1,4 +1,4 @@
-# MURAD | Arabic Question Intent Classification
+# Arabic Question Intent Classification Using LLMs
 
 An original academic Arabic NLP project for **Project 6**, using AAFAQ and a pretrained Qwen2.5-7B-Instruct LLM. The system identifies the purpose of an Arabic question rather than answering it. The final method is **V6: dynamic few-shot prompting, character TF-IDF example retrieval, and restricted next-token logits**. No model training or fine-tuning was performed.
 
@@ -137,7 +137,7 @@ The Streamlit application was successfully connected to the active Kaggle V6 not
 
 ### Interface and connection
 
-![Murad homepage, evaluation metrics, and ready Kaggle connection](demo/screenshots/01_homepage.png)
+![Application homepage, evaluation metrics, and ready Kaggle connection](demo/screenshots/01_homepage.png)
 
 ### Prediction and explanation
 
